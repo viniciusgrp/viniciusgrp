@@ -36,7 +36,20 @@ export function Experience() {
                   <h3 className="font-display text-xl font-semibold text-foreground md:text-2xl">
                     {job.role}
                   </h3>
-                  <p className="mt-1 text-accent">{job.company}</p>
+                  <p className="mt-1 text-accent">
+                    {job.href ? (
+                      <a
+                        href={job.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline-offset-4 transition-colors hover:underline"
+                      >
+                        {job.company}
+                      </a>
+                    ) : (
+                      job.company
+                    )}
+                  </p>
                   <ul className="mt-5 space-y-2">
                     {job.description.map((line) => (
                       <li

@@ -21,13 +21,15 @@ export const metadata: Metadata = {
     template: "%s · Vinicius Pacheco",
   },
   description:
-    "Portfolio de Vinicius Pacheco, Desenvolvedor Full Stack com foco em TypeScript, Next.js, Node.js e Python. Criador do Bora Marcar.",
+    "Portfolio de Vinicius Pacheco, Desenvolvedor Full Stack com foco em TypeScript, Next.js, Node.js e Python.",
   keywords: [
     "Vinicius Pacheco",
     "Full Stack",
     "Next.js",
     "TypeScript",
-    "Bora Marcar",
+    "Horário Certo",
+    "Tá Feito",
+    "Edusense",
     "Desenvolvedor",
   ],
   authors: [{ name: "Vinicius Pacheco", url: "https://github.com/viniciusgrp" }],
