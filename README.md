@@ -1,9 +1,10 @@
-﻿### Hi there, bem-vindo ao meu perfil
+﻿### Olá, bem-vindo ao meu perfil
 
-**Vinicius Pacheco** - Desenvolvedor Full Stack (TypeScript, Next.js, Node, Python).
+**Vinicius Pacheco** - Desenvolvedor Full Stack (TypeScript, Next.js, React Native, Node, Python).
 
 **Projetos**
-- [Bora Marcar](https://boramarcar.com.br) - Software de agendamento e gestão para barbearias e salões
-- [Juntos](https://juntos.viniciusgrp.com.br) - Companheiro de finanças
+- [Horário Certo](https://horariocerto.app) - Plataforma de agendamento e gestão para barbearias, salões e pequenos negócios.
+- [Tá Feito](https://github.com/viniciusgrp/TaFeito) - Aplicativo mobile de gerenciamento de tarefas pessoais e familiares com gamificação (Expo / React Native e Supabase).
+- [Edusense](https://www.edusense.com.br) - Plataforma de aprendizagem corporativa e gestão de habilidades.
 
 [LinkedIn](https://linkedin.com/in/viniciusgrp) · [GitHub](https://github.com/viniciusgrp)
