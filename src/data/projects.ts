@@ -26,13 +26,4 @@ export const projects: Project[] = [
     stack: ["TypeScript", "Expo", "React Native", "Supabase"],
     featured: true,
   },
-  {
-    name: "Edusense",
-    tagline: "Aprendizagem corporativa e gestão de habilidades",
-    description:
-      "Plataforma de aprendizagem corporativa e gestão de habilidades.",
-    href: "https://www.edusense.com.br",
-    stack: ["JavaScript", "Node.js", "Angular", "Vue"],
-    featured: true,
-  },
 ];

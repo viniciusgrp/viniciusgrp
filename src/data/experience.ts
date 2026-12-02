@@ -4,11 +4,13 @@
   period: string;
   mode: string;
   description: string[];
+  href?: string;
 };
 
 export const experience: ExperienceItem[] = [
   {
     company: "Edusense",
+    href: "https://www.edusense.com.br",
     role: "Desenvolvedor Full Stack",
     period: "Ago 2025 - Atual",
     mode: "Home office",

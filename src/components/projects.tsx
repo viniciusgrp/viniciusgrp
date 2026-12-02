@@ -19,8 +19,8 @@ export function Projects() {
             Projetos
           </h2>
           <p className="mt-4 max-w-lg text-muted">
-            Produtos que construí e mantenho - do agendamento à aprendizagem
-            corporativa.
+            Produtos pessoais que construí e mantenho - do agendamento às
+            tarefas.
           </p>
         </FadeIn>
 
