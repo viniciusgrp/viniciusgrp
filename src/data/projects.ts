@@ -9,20 +9,30 @@
 
 export const projects: Project[] = [
   {
-    name: "Bora Marcar",
-    tagline: "Agenda e gestão para barbearias e salões",
+    name: "Horário Certo",
+    tagline: "Agendamento e gestão para negócios de hora marcada",
     description:
-      "SaaS de agendamento e gestão: link público 24h, sinal antecipado anti no-show, comissões automáticas, fechamento de caixa e fidelização - tudo em um só sistema.",
-    href: "https://boramarcar.com.br",
-    stack: ["TypeScript", "Next.js", "Node.js", "Prisma"],
+      "Plataforma de agendamento e gestão para barbearias, salões e pequenos negócios.",
+    href: "https://horariocerto.app",
+    stack: ["TypeScript", "React", "Supabase"],
     featured: true,
   },
   {
-    name: "Juntos",
-    tagline: "O companheiro das suas finanças",
+    name: "Tá Feito",
+    tagline: "Tarefas pessoais e familiares, com gamificação",
     description:
-      "Aplicação de finanças pessoais para organizar a vida financeira com clareza e praticidade.",
-    href: "https://juntos.viniciusgrp.com.br",
-    stack: ["TypeScript", "Next.js", "Node.js"],
+      "Aplicativo mobile de gerenciamento de tarefas pessoais e familiares com gamificação (Expo / React Native e Supabase).",
+    href: "https://github.com/viniciusgrp/TaFeito",
+    stack: ["TypeScript", "Expo", "React Native", "Supabase"],
+    featured: true,
+  },
+  {
+    name: "Edusense",
+    tagline: "Aprendizagem corporativa e gestão de habilidades",
+    description:
+      "Plataforma de aprendizagem corporativa e gestão de habilidades.",
+    href: "https://www.edusense.com.br",
+    stack: ["JavaScript", "Node.js", "Angular", "Vue"],
+    featured: true,
   },
 ];
